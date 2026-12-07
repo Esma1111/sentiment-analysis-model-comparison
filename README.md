@@ -24,9 +24,9 @@ Machine Learning Models
 
 Three classification algorithms are implemented:
 
-    *Logistic Regression
-    *Support Vector Machine (SVM)
-    *K-Nearest Neighbors (KNN)
+    Logistic Regression
+    Support Vector Machine (SVM)
+    K-Nearest Neighbors (KNN)
 
 Hyperparameter Optimization
 
@@ -56,9 +56,9 @@ The classification_report function from Scikit-learn is used to generate evaluat
 
 Technologies Used:
 
-    *Python
-    *Hugging Face Datasets
-    *Sentence Transformers
-    *Scikit-learn
-    *NumPy
-    *Joblib
+    Python
+    Hugging Face Datasets
+    Sentence Transformers
+    Scikit-learn
+    NumPy
+    Joblib
