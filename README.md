@@ -4,6 +4,7 @@ Project Overview
 This project focuses on binary sentiment classification of movie reviews using the Rotten Tomatoes dataset.
 
 Text data is transformed into numerical sentence embeddings using the all-MiniLM-L6-v2 model from Sentence Transformers. Three different machine learning algorithms are then trained and compared to evaluate their performance in classifying reviews as positive or negative.
+
 Dataset
 
     Source: Rotten Tomatoes Dataset
@@ -11,6 +12,8 @@ Dataset
     Classes:
         0: Negative Review
         1: Positive Review
+
+
 
 Embedding Model
 
@@ -21,9 +24,9 @@ Machine Learning Models
 
 Three classification algorithms are implemented:
 
-    Logistic Regression
-    Support Vector Machine (SVM)
-    K-Nearest Neighbors (KNN)
+    *Logistic Regression
+    *Support Vector Machine (SVM)
+    *K-Nearest Neighbors (KNN)
 
 Hyperparameter Optimization
 
@@ -37,6 +40,7 @@ The optimization process explores different configurations, including:
     Distance metrics
     Class weights
 
+
 Model Evaluation
 
 Models are evaluated on the test dataset using the following metrics:
@@ -47,11 +51,14 @@ Models are evaluated on the test dataset using the following metrics:
     Support: Number of actual samples in each class.
 
 The classification_report function from Scikit-learn is used to generate evaluation reports for both sentiment classes.
-Technologies Used
 
-    Python
-    Hugging Face Datasets
-    Sentence Transformers
-    Scikit-learn
-    NumPy
-    Joblib
+
+
+Technologies Used:
+
+    *Python
+    *Hugging Face Datasets
+    *Sentence Transformers
+    *Scikit-learn
+    *NumPy
+    *Joblib
