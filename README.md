@@ -62,3 +62,22 @@ Technologies Used:
     Scikit-learn
     NumPy
     Joblib
+
+
+
+Project Structure
+
+
+sentiment-analysis-model-comparison/
+│
+├── models/
+│   ├── best_logreg_model.pkl
+│   ├── best_svc_model.pkl
+│   └── best_knn_model.pkl
+│
+├── notebooks/
+│   └── sentiment_analysis.ipynb
+│
+├── README.md
+└── requirements.txt
+
